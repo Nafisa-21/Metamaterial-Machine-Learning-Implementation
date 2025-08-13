@@ -12,6 +12,10 @@ This study presents a polarization-insensitive ultra-broadband terahertz metamat
 **Conference**  
 _Submitted to a Conference_
 
+**PDF**  
+[ArXiv](https://arxiv.org/abs/2508.08611)
+
+
 #### Overview
 
 <img src="nafisa_meta_ml.png" alt="Dataset Overview" width="800"/>
