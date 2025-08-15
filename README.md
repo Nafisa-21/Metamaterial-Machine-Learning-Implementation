@@ -15,6 +15,16 @@ _Submitted to a Conference_
 **PDF**  
 [ArXiv](https://arxiv.org/abs/2508.08611)
 
+**BibTeX**
+
+```bibtex
+@article{anjum2025performance,
+  title={Performance Benchmarking of Machine Learning Models for Terahertz Metamaterial Absorber Prediction},
+  author={Anjum, Nafisa and Hasan, Robiul},
+  journal={arXiv preprint arXiv:2508.08611},
+  year={2025}
+}
+```
 
 #### Overview
 
